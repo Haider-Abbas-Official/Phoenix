@@ -30,18 +30,17 @@ The app runs fully offline — no cloud services, remote servers, or external AP
 
 ## 📸 Screenshots
 
-<img width="1117" height="792" alt="image" src="https://github.com/user-attachments/assets/bfe8afa8-71c2-41c9-8413-032d6d144677" />
+<img width="1096" height="781" alt="image" src="https://github.com/user-attachments/assets/0f8b2797-85dd-4602-8ba2-f65c4b0a773c" />
 
-<img width="1097" height="775" alt="image" src="https://github.com/user-attachments/assets/9cec1f0b-427f-41c4-b3a1-dc6a0bc30fe2" />
+<img width="1102" height="771" alt="image" src="https://github.com/user-attachments/assets/50cbdb1d-fc77-4766-8599-ee53e3acb25d" />
 
-<img width="1106" height="775" alt="image" src="https://github.com/user-attachments/assets/d71c664a-460c-42a7-a427-cfbcfec29cd1" />
+<img width="1092" height="769" alt="image" src="https://github.com/user-attachments/assets/483760a9-7553-4976-aaba-dbec7b124436" />
 
-<img width="1103" height="768" alt="image" src="https://github.com/user-attachments/assets/85c361f8-289b-4da3-a4aa-64bd197902f5" />
+<img width="1096" height="778" alt="image" src="https://github.com/user-attachments/assets/d51b3401-4c14-4710-b738-74e713b71d22" />
 
-<img width="1093" height="784" alt="image" src="https://github.com/user-attachments/assets/b06eb1bb-6666-45c4-bbdd-47935f8cd0f0" />
+<img width="1099" height="772" alt="image" src="https://github.com/user-attachments/assets/d532c816-3c3d-4e96-9966-a2c75347dc5a" />
 
-<img width="1096" height="774" alt="image" src="https://github.com/user-attachments/assets/ed479ab6-3f78-429e-aa78-ff4e30256d84" />
-
+<img width="1103" height="774" alt="image" src="https://github.com/user-attachments/assets/48f263e3-f129-4d71-a6b9-98c3b6c2ed2c" />
 
 ---
 
