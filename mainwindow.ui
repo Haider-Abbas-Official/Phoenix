@@ -1,0 +1,1153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+<class>MainWindow</class>
+<widget class="QMainWindow" name="MainWindow">
+<widget class="QWidget" name="centralwidget">
+<layout class="QHBoxLayout" name="layout102">
+<item>
+<widget class="QFrame" name="sidebar">
+<layout class="QVBoxLayout" name="layout101">
+<item>
+<widget class="QLabel" name="brand">
+<property name="text">
+<string>PHOENIX</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="brandSub">
+<property name="text">
+<string>Security</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_6">
+<property name="text">
+<string>Dashboard</string>
+</property>
+<property name="checkable">
+<bool>true</bool>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_5">
+<property name="text">
+<string>Antivirus</string>
+</property>
+<property name="checkable">
+<bool>true</bool>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_8">
+<property name="text">
+<string>Vault</string>
+</property>
+<property name="checkable">
+<bool>true</bool>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_7">
+<property name="text">
+<string>Cleaner</string>
+</property>
+<property name="checkable">
+<bool>true</bool>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_9">
+<property name="text">
+<string>DNS</string>
+</property>
+<property name="checkable">
+<bool>true</bool>
+</property>
+</widget>
+</item>
+<item>
+<spacer name="space100">
+<property name="orientation">
+<enum>Qt::Vertical</enum>
+</property>
+<property name="sizeHint">
+<size>
+<width>1</width>
+<height>1</height>
+</size>
+</property>
+</spacer>
+</item>
+<item>
+<widget class="QPushButton" name="settingsNav">
+<property name="text">
+<string>Settings</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="profileNav">
+<property name="text">
+<string>Profile</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="themeToggle">
+<property name="text">
+<string>Light theme</string>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QStackedWidget" name="stackedWidget">
+<widget class="QWidget" name="home">
+<layout class="QVBoxLayout" name="layout17">
+<item>
+<widget class="QLabel" name="heading16">
+<property name="text">
+<string>Dashboard</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QFrame" name="card3">
+<layout class="QVBoxLayout" name="layout4">
+<item>
+<widget class="QLabel" name="caption1">
+<property name="text">
+<string>Antivirus</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="caption2">
+<property name="text">
+<string>Check files for known signatures and suspicious behavior.</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton">
+<property name="text">
+<string>Open scanner  →</string>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<layout class="QHBoxLayout" name="layout11">
+<item>
+<widget class="QFrame" name="card6">
+<layout class="QVBoxLayout" name="layout7">
+<item>
+<widget class="QLabel" name="caption5">
+<property name="text">
+<string>Account</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_4">
+<property name="text">
+<string>Open profile</string>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QFrame" name="card9">
+<layout class="QVBoxLayout" name="layout10">
+<item>
+<widget class="QLabel" name="caption8">
+<property name="text">
+<string>Preferences</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_3">
+<property name="text">
+<string>Open settings</string>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<widget class="QFrame" name="card13">
+<layout class="QVBoxLayout" name="layout14">
+<item>
+<widget class="QLabel" name="caption12">
+<property name="text">
+<string>Activity</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_2">
+<property name="text">
+<string>View event log</string>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<spacer name="space15">
+<property name="orientation">
+<enum>Qt::Vertical</enum>
+</property>
+<property name="sizeHint">
+<size>
+<width>1</width>
+<height>1</height>
+</size>
+</property>
+</spacer>
+</item>
+</layout>
+</widget>
+<widget class="QWidget" name="anti">
+<layout class="QVBoxLayout" name="layout35">
+<item>
+<widget class="QLabel" name="heading34">
+<property name="text">
+<string>Antivirus</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QFrame" name="card21">
+<layout class="QVBoxLayout" name="layout22">
+<item>
+<widget class="QLabel" name="caption18">
+<property name="text">
+<string>Scan locations</string>
+</property>
+</widget>
+</item>
+<item>
+<layout class="QHBoxLayout" name="layout19">
+<item>
+<widget class="QPushButton" name="pushButton_20">
+<property name="text">
+<string>Quick scan</string>
+</property>
+<property name="checkable">
+<bool>true</bool>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_19">
+<property name="text">
+<string>Full scan</string>
+</property>
+<property name="checkable">
+<bool>true</bool>
+</property>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<layout class="QHBoxLayout" name="layout20">
+<item>
+<widget class="QPushButton" name="pushButton_21">
+<property name="text">
+<string>Start scan</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_22">
+<property name="text">
+<string>View quarantine</string>
+</property>
+</widget>
+</item>
+</layout>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<layout class="QHBoxLayout" name="layout32">
+<item>
+<widget class="QFrame" name="card24">
+<layout class="QVBoxLayout" name="layout25">
+<item>
+<widget class="QLabel" name="caption23">
+<property name="text">
+<string>Files scanned</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="label_59">
+<property name="text">
+<string>—</string>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QFrame" name="card27">
+<layout class="QVBoxLayout" name="layout28">
+<item>
+<widget class="QLabel" name="caption26">
+<property name="text">
+<string>Files skipped or failed</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="label_60">
+<property name="text">
+<string>—</string>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QFrame" name="card30">
+<layout class="QVBoxLayout" name="layout31">
+<item>
+<widget class="QLabel" name="caption29">
+<property name="text">
+<string>Quarantined</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="label_61">
+<property name="text">
+<string>—</string>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<widget class="QLabel" name="label_62">
+<property name="text">
+<string>
+</string>
+</property>
+</widget>
+</item>
+<item>
+<spacer name="space33">
+<property name="orientation">
+<enum>Qt::Vertical</enum>
+</property>
+<property name="sizeHint">
+<size>
+<width>1</width>
+<height>1</height>
+</size>
+</property>
+</spacer>
+</item>
+</layout>
+</widget>
+<widget class="QWidget" name="anti_qrt">
+<layout class="QVBoxLayout" name="layout38">
+<item>
+<widget class="QLabel" name="heading37">
+<property name="text">
+<string>Quarantine</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QTableView" name="tableView_2">
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="label_58">
+<property name="text">
+<string>
+</string>
+</property>
+</widget>
+</item>
+<item>
+<layout class="QHBoxLayout" name="layout36">
+<item>
+<widget class="QPushButton" name="pushButton_23">
+<property name="text">
+<string>Open folder</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_25">
+<property name="text">
+<string>Restore selected</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_24">
+<property name="text">
+<string>Delete selected</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_26">
+<property name="text">
+<string>Activity log</string>
+</property>
+</widget>
+</item>
+</layout>
+</item>
+</layout>
+</widget>
+<widget class="QWidget" name="vault">
+<layout class="QVBoxLayout" name="layout61">
+<item>
+<widget class="QLabel" name="heading60">
+<property name="text">
+<string>Vault</string>
+</property>
+</widget>
+</item>
+<item>
+<layout class="QHBoxLayout" name="layout45">
+<item>
+<widget class="QFrame" name="card40">
+<layout class="QVBoxLayout" name="layout41">
+<item>
+<widget class="QLabel" name="caption39">
+<property name="text">
+<string>Saved credentials</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_10">
+<property name="text">
+<string>Password manager</string>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QFrame" name="card43">
+<layout class="QVBoxLayout" name="layout44">
+<item>
+<widget class="QLabel" name="caption42">
+<property name="text">
+<string>Personal files</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_11">
+<property name="text">
+<string>File vault</string>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<layout class="QHBoxLayout" name="layout58">
+<item>
+<widget class="QFrame" name="card47">
+<layout class="QVBoxLayout" name="layout48">
+<item>
+<widget class="QLabel" name="caption46">
+<property name="text">
+<string>Passwords</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="label_65">
+<property name="text">
+<string>—</string>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QFrame" name="card50">
+<layout class="QVBoxLayout" name="layout51">
+<item>
+<widget class="QLabel" name="caption49">
+<property name="text">
+<string>Documents</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="label_66">
+<property name="text">
+<string>—</string>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QFrame" name="card53">
+<layout class="QVBoxLayout" name="layout54">
+<item>
+<widget class="QLabel" name="caption52">
+<property name="text">
+<string>Photos</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="label_67">
+<property name="text">
+<string>—</string>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QFrame" name="card56">
+<layout class="QVBoxLayout" name="layout57">
+<item>
+<widget class="QLabel" name="caption55">
+<property name="text">
+<string>Other</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="label_68">
+<property name="text">
+<string>—</string>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<widget class="QLabel" name="label_53">
+<property name="text">
+<string>
+</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="label_54">
+<property name="text">
+<string>
+</string>
+</property>
+</widget>
+</item>
+<item>
+<spacer name="space59">
+<property name="orientation">
+<enum>Qt::Vertical</enum>
+</property>
+<property name="sizeHint">
+<size>
+<width>1</width>
+<height>1</height>
+</size>
+</property>
+</spacer>
+</item>
+</layout>
+</widget>
+<widget class="QWidget" name="vault_files">
+<layout class="QVBoxLayout" name="layout64">
+<item>
+<widget class="QLabel" name="heading63">
+<property name="text">
+<string>File vault</string>
+</property>
+</widget>
+</item>
+<item>
+<layout class="QHBoxLayout" name="layout62">
+<item>
+<widget class="QLabel" name="label_42">
+<property name="text">
+<string>
+</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_13">
+<property name="text">
+<string>Unlock files</string>
+</property>
+<property name="checkable">
+<bool>true</bool>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_12">
+<property name="text">
+<string>Open folder</string>
+</property>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<widget class="QTableView" name="tableView">
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="label_55">
+<property name="text">
+<string>
+</string>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+<widget class="QWidget" name="vault_password">
+<layout class="QVBoxLayout" name="layout68">
+<item>
+<widget class="QLabel" name="heading67">
+<property name="text">
+<string>Password manager</string>
+</property>
+</widget>
+</item>
+<item>
+<layout class="QHBoxLayout" name="layout65">
+<item>
+<widget class="QLineEdit" name="lineEdit">
+<property name="placeholderText">
+<string>Title</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLineEdit" name="lineEdit_2">
+<property name="placeholderText">
+<string>Password</string>
+</property>
+<property name="echoMode">
+<enum>QLineEdit::Password</enum>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_14">
+<property name="text">
+<string>Save entry</string>
+</property>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<widget class="QTableWidget" name="tableWidget">
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="label_15">
+<property name="text">
+<string>
+</string>
+</property>
+</widget>
+</item>
+<item>
+<layout class="QHBoxLayout" name="layout66">
+<item>
+<widget class="QPushButton" name="pushButton_15">
+<property name="text">
+<string>Edit selected</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_16">
+<property name="text">
+<string>Delete selected</string>
+</property>
+</widget>
+</item>
+</layout>
+</item>
+</layout>
+</widget>
+<widget class="QWidget" name="clean">
+<layout class="QVBoxLayout" name="layout76">
+<item>
+<widget class="QLabel" name="heading75">
+<property name="text">
+<string>Junk cleaner</string>
+</property>
+</widget>
+</item>
+<item>
+<layout class="QHBoxLayout" name="layout69">
+<item>
+<widget class="QPushButton" name="pushButton_38">
+<property name="text">
+<string>Temporary files and system junk</string>
+</property>
+<property name="checkable">
+<bool>true</bool>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="label_49">
+<property name="text">
+<string>
+</string>
+</property>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<layout class="QHBoxLayout" name="layout70">
+<item>
+<widget class="QPushButton" name="pushButton_39">
+<property name="text">
+<string>Browser and internet cache</string>
+</property>
+<property name="checkable">
+<bool>true</bool>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="label_50">
+<property name="text">
+<string>
+</string>
+</property>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<layout class="QHBoxLayout" name="layout71">
+<item>
+<widget class="QPushButton" name="pushButton_40">
+<property name="text">
+<string>Graphics and media cache</string>
+</property>
+<property name="checkable">
+<bool>true</bool>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="label_51">
+<property name="text">
+<string>
+</string>
+</property>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<layout class="QHBoxLayout" name="layout72">
+<item>
+<widget class="QPushButton" name="pushButton_41">
+<property name="text">
+<string>Application cache</string>
+</property>
+<property name="checkable">
+<bool>true</bool>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="label_52">
+<property name="text">
+<string>
+</string>
+</property>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<widget class="QProgressBar" name="progressBar">
+</widget>
+</item>
+<item>
+<layout class="QHBoxLayout" name="layout73">
+<item>
+<widget class="QPushButton" name="pushButton_17">
+<property name="text">
+<string>Analyze files</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_18">
+<property name="text">
+<string>Clean selected</string>
+</property>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<spacer name="space74">
+<property name="orientation">
+<enum>Qt::Vertical</enum>
+</property>
+<property name="sizeHint">
+<size>
+<width>1</width>
+<height>1</height>
+</size>
+</property>
+</spacer>
+</item>
+</layout>
+</widget>
+<widget class="QWidget" name="dns">
+<layout class="QVBoxLayout" name="layout85">
+<item>
+<widget class="QLabel" name="heading84">
+<property name="text">
+<string>DNS settings</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QFrame" name="card81">
+<layout class="QVBoxLayout" name="layout82">
+<item>
+<widget class="QLabel" name="caption77">
+<property name="text">
+<string>Network adapter · IPv4</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QComboBox" name="adapterPicker">
+</widget>
+</item>
+<item>
+<layout class="QHBoxLayout" name="layout80">
+<item>
+<widget class="QLabel" name="caption78">
+<property name="text">
+<string>Primary</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="label_57">
+<property name="text">
+<string>
+</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="caption79">
+<property name="text">
+<string>Secondary</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="label_63">
+<property name="text">
+<string>
+</string>
+</property>
+</widget>
+</item>
+</layout>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QTableWidget" name="tableWidget_2">
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="label_64">
+<property name="text">
+<string>
+</string>
+</property>
+</widget>
+</item>
+<item>
+<layout class="QHBoxLayout" name="layout83">
+<item>
+<widget class="QPushButton" name="pushButton_27">
+<property name="text">
+<string>Apply preset</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_28">
+<property name="text">
+<string>Restore automatic DNS</string>
+</property>
+</widget>
+</item>
+</layout>
+</item>
+</layout>
+</widget>
+<widget class="QWidget" name="settings">
+<layout class="QVBoxLayout" name="layout91">
+<item>
+<widget class="QLabel" name="heading90">
+<property name="text">
+<string>Settings</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QFrame" name="card86">
+<layout class="QVBoxLayout" name="layout87">
+<item>
+<widget class="QPushButton" name="pushButton_31">
+<property name="text">
+<string>Launch at Windows startup</string>
+</property>
+<property name="checkable">
+<bool>true</bool>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_32">
+<property name="text">
+<string>Request administrator privileges</string>
+</property>
+<property name="checkable">
+<bool>true</bool>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_33">
+<property name="text">
+<string>Open profile at startup</string>
+</property>
+<property name="checkable">
+<bool>true</bool>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_34">
+<property name="text">
+<string>Automatically clear logs</string>
+</property>
+<property name="checkable">
+<bool>true</bool>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_37">
+<property name="text">
+<string>Hide encrypted file names</string>
+</property>
+<property name="checkable">
+<bool>true</bool>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<layout class="QHBoxLayout" name="layout88">
+<item>
+<widget class="QPushButton" name="pushButton_29">
+<property name="text">
+<string>Restore defaults</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_30">
+<property name="text">
+<string>Save settings</string>
+</property>
+</widget>
+</item>
+</layout>
+</item>
+<item>
+<spacer name="space89">
+<property name="orientation">
+<enum>Qt::Vertical</enum>
+</property>
+<property name="sizeHint">
+<size>
+<width>1</width>
+<height>1</height>
+</size>
+</property>
+</spacer>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_42">
+<property name="text">
+<string>Reset application data…</string>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+<widget class="QWidget" name="logs">
+<layout class="QVBoxLayout" name="layout93">
+<item>
+<widget class="QLabel" name="heading92">
+<property name="text">
+<string>Activity log</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QTextBrowser" name="textBrowser">
+</widget>
+</item>
+</layout>
+</widget>
+<widget class="QWidget" name="user">
+<layout class="QVBoxLayout" name="layout99">
+<item>
+<widget class="QLabel" name="heading98">
+<property name="text">
+<string>Profile</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QFrame" name="card95">
+<layout class="QVBoxLayout" name="layout96">
+<item>
+<widget class="QLabel" name="caption94">
+<property name="text">
+<string>Unlock your vault</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLineEdit" name="lineEdit_3">
+<property name="placeholderText">
+<string>Username</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLineEdit" name="lineEdit_4">
+<property name="placeholderText">
+<string>Password</string>
+</property>
+<property name="echoMode">
+<enum>QLineEdit::Password</enum>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QPushButton" name="pushButton_35">
+<property name="text">
+<string>Sign in / create profile</string>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="label_43">
+<property name="text">
+<string>
+</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QLabel" name="label_44">
+<property name="text">
+<string>
+</string>
+</property>
+</widget>
+</item>
+<item>
+<spacer name="space97">
+<property name="orientation">
+<enum>Qt::Vertical</enum>
+</property>
+<property name="sizeHint">
+<size>
+<width>1</width>
+<height>1</height>
+</size>
+</property>
+</spacer>
+</item>
+</layout>
+</widget>
+</widget>
+</item>
+</layout>
+</widget>
+</widget>
+<resources/>
+<connections/>
+</ui>

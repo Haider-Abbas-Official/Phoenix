@@ -1,0 +1,13 @@
+QT += core sql testlib
+QT -= gui
+CONFIG += console testcase c++17
+CONFIG -= app_bundle
+INCLUDEPATH += .. ../include
+QMAKE_CXXFLAGS += -maes -msse4.1
+LIBS += -lcrypt32
+SOURCES += regression.cpp ../storage.cpp ../vault.cpp ../scanner.cpp ../quarantine.cpp ../MalwareHashComparison.cpp ../HeuristicScanner.cpp
+RESOURCES += ../resources.qrc
+QT += network
+SOURCES += ../profile.cpp
+SOURCES += ../PathProvider.cpp
+LIBS += -lshell32

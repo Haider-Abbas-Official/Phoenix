@@ -1,0 +1,8 @@
+/build/
+/debug/
+/release/
+/.qtcreator/
+*.pro.user*
+/ProgramFiles/
+/DataFiles/HashData.txt
+/DataFiles/JunkPaths.txt
