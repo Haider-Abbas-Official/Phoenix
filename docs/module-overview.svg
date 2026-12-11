@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="220" viewBox="0 0 1120 220" role="img" aria-labelledby="title">
+<title id="title">Phoenix modules: Antivirus, Vault, Cleaner, and DNS</title>
+<defs><linearGradient id="panel" x1="0%" x2="100%" y1="0%" y2="100%"><stop stop-color="#181c29"/><stop offset="1" stop-color="#101520"/></linearGradient></defs>
+<rect x="1" y="1" width="1118" height="218" rx="22" fill="#0d121c" stroke="#374150"/>
+<g transform="translate(20 20)">
+<rect width="258" height="180" rx="14" fill="url(#panel)" stroke="#363e50"/>
+<rect x="20" y="20" width="56" height="56" rx="13" fill="#ffa373" opacity=".17"/>
+<path d="M18 5l11 4v8c0 8-4 13-11 17C11 30 7 25 7 17V9z M13 19l4 4 7-8" transform="translate(29 29)" fill="none" stroke="#ffa373" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="111" fill="#f3f6fb" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="650">Antivirus</text>
+<text x="20" y="143" fill="#bdcada" font-family="Segoe UI,Arial,sans-serif" font-size="16">Scan and quarantine</text>
+</g>
+<g transform="translate(294 20)">
+<rect width="258" height="180" rx="14" fill="url(#panel)" stroke="#363e50"/>
+<rect x="20" y="20" width="56" height="56" rx="13" fill="#bcabff" opacity=".17"/>
+<path d="M8 16h20v16H8z M12 16v-5a6 6 0 0 1 12 0v5 M18 22v4" transform="translate(29 29)" fill="none" stroke="#bcabff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="111" fill="#f3f6fb" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="650">Vault</text>
+<text x="20" y="143" fill="#bdcada" font-family="Segoe UI,Arial,sans-serif" font-size="16">Credentials and files</text>
+</g>
+<g transform="translate(568 20)">
+<rect width="258" height="180" rx="14" fill="url(#panel)" stroke="#363e50"/>
+<rect x="20" y="20" width="56" height="56" rx="13" fill="#80d7ca" opacity=".17"/>
+<path d="M7 24l10-10 10 10-10 8z M20 17L30 7 M8 29l5-5 M13 31l4-5" transform="translate(29 29)" fill="none" stroke="#80d7ca" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="111" fill="#f3f6fb" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="650">Cleaner</text>
+<text x="20" y="143" fill="#bdcada" font-family="Segoe UI,Arial,sans-serif" font-size="16">Review and reclaim space</text>
+</g>
+<g transform="translate(842 20)">
+<rect width="258" height="180" rx="14" fill="url(#panel)" stroke="#363e50"/>
+<rect x="20" y="20" width="56" height="56" rx="13" fill="#8bc5ff" opacity=".17"/>
+<path d="M31 18a13 13 0 1 1-26 0a13 13 0 1 1 26 0 M5 18h26 M18 5a7 13 0 1 0 0 26a7 13 0 1 0 0-26" transform="translate(29 29)" fill="none" stroke="#8bc5ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="111" fill="#f3f6fb" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="650">DNS</text>
+<text x="20" y="143" fill="#bdcada" font-family="Segoe UI,Arial,sans-serif" font-size="16">Manage adapter presets</text>
+</g>
+</svg>

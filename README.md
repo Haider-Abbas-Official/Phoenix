@@ -4,6 +4,8 @@
 
 Phoenix Security is a Windows desktop suite for on-demand malware scanning, local file and password storage, junk cleanup, and DNS configuration. It is built in C++17 with Qt Widgets and stores its data locally in SQLite.
 
+[**Download for Windows x64**](https://github.com/Haider-Abbas-Official/Phoenix/releases/latest) · [Screenshots](#screenshots) · [Build from source](#technology-and-source)
+
 ## Quick start
 
 1. Download **Phoenix-Security-Windows-x64.zip** from the [latest GitHub release](https://github.com/Haider-Abbas-Official/Phoenix/releases/latest).
@@ -13,6 +15,8 @@ Phoenix Security is a Windows desktop suite for on-demand malware scanning, loca
 Phoenix creates its local settings and profile database on first launch. Windows may ask for administrator permission when applying DNS changes.
 
 ## Features
+
+![Phoenix modules for antivirus, vault, cleanup, and DNS](docs/module-overview.svg)
 
 | Module | What it does |
 | --- | --- |
@@ -30,21 +34,15 @@ The compact signature catalog contains 2,285,135 verified rows. The signature an
 
 ![Phoenix Security Dashboard](docs/screenshots/dashboard.png)
 
-### Antivirus
+### Module gallery
 
-![Antivirus scan options and results](docs/screenshots/antivirus.png)
+<a name="antivirus"></a>
 
-### Vault
-
-![File vault and password manager overview](docs/screenshots/vault.png)
-
-### Junk cleaner
-
-![Cleanup categories and space estimates](docs/screenshots/cleaner.png)
-
-### DNS settings
-
-![DNS adapter, presets, and actions](docs/screenshots/dns.png)
+| Antivirus | Vault |
+| --- | --- |
+| [![Antivirus scan options and results](docs/screenshots/antivirus.png)](docs/screenshots/antivirus.png) | [![File vault and password manager overview](docs/screenshots/vault.png)](docs/screenshots/vault.png) |
+| **Junk cleaner** | **DNS settings** |
+| [![Cleanup categories and space estimates](docs/screenshots/cleaner.png)](docs/screenshots/cleaner.png) | [![DNS adapter, presets, and actions](docs/screenshots/dns.png)](docs/screenshots/dns.png) |
 
 ## Technology and source
 
