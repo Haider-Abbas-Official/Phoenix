@@ -1,10 +1,10 @@
-![Phoenix Security by Haider Abbas](docs/phoenix-banner.png)
+![Phoenix Security · Endpoint utilities](docs/project-banner.svg)
 
 # Phoenix Security App
 
 Phoenix Security is a Windows desktop suite for on-demand malware scanning, local file and password storage, junk cleanup, and DNS configuration. It is built in C++17 with Qt Widgets and stores its data locally in SQLite.
 
-## Download and run
+## Quick start
 
 1. Download **Phoenix-Security-Windows-x64.zip** from the [latest GitHub release](https://github.com/Haider-Abbas-Official/Phoenix/releases/latest).
 2. Extract the whole archive into a folder you can write to.
@@ -12,7 +12,7 @@ Phoenix Security is a Windows desktop suite for on-demand malware scanning, loca
 
 Phoenix creates its local settings and profile database on first launch. Windows may ask for administrator permission when applying DNS changes.
 
-## Overview
+## Features
 
 | Module | What it does |
 | --- | --- |
@@ -46,7 +46,7 @@ The compact signature catalog contains 2,285,135 verified rows. The signature an
 
 ![DNS adapter, presets, and actions](docs/screenshots/dns.png)
 
-## Build from source
+## Technology and source
 
 Open [PHOENIX-SECURITY.pro](PHOENIX-SECURITY.pro) in Qt Creator and select a **64-bit Windows Desktop Qt 6.10 MinGW** kit. Build and run the Release configuration. The qmake project copies both SQLite catalogs to the build's `ProgramFiles/DataFiles` directory.
 
